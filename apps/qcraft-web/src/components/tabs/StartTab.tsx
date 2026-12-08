@@ -8,7 +8,7 @@ export function StartTab({ onStart, onView }: {
     <h2 className="tab__title">Q-CRAFT: understand the model, then build a defensible comparison</h2>
     <p className="tab__lede">The Quantitative Climate Risk Assessment Fiscal Tool connects long-run
       macroeconomic assumptions to fiscal outcomes and climate risk. The IMF workbook is the authoritative
-      implementation; this Explorer is an independent tool by Teal Insights and NatureFinance.</p>
+      implementation. A SovTech tool, built by Teal Insights and commissioned by NatureFinance.</p>
     <div className="intro__links">
       <button type="button" className="button" onClick={onStart}>Start Uganda in Current</button>{' '}
       <button type="button" className="button button--ghost" onClick={() => onView('Baseline')}>Continue selected run</button>

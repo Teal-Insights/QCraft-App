@@ -214,8 +214,8 @@ export function buildReadme(
     '',
     wrap(
       'Q-CRAFT Explorer is a free, open-source reimplementation of the IMF’s ' +
-        'Quantitative Climate Risk Assessment Fiscal Tool, by Teal Insights and ' +
-        'NatureFinance. This is not an official IMF product and nothing in this ' +
+        'Quantitative Climate Risk Assessment Fiscal Tool. A SovTech tool, built by Teal Insights and ' +
+        'commissioned by NatureFinance. This is not an official IMF product and nothing in this ' +
         'packet is an IMF view. The IMF workbook and the IMF training materials ' +
         'remain the authoritative versions of the method.',
     ),

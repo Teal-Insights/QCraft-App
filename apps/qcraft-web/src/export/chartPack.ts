@@ -346,7 +346,7 @@ ${assumptionsBlock(manifest)}
 ${figures.map((figure) => renderPackFigure(figure, sourceLine)).join('\n')}
 
 <footer class="packfoot">
-  <p>Q-CRAFT Explorer is a free, open-source reimplementation of the IMF’s Quantitative Climate Risk Assessment Fiscal Tool, by Teal Insights and NatureFinance. <strong>This is not an official IMF product</strong> and nothing in this pack is an IMF view.</p>
+  <p>Q-CRAFT Explorer is a free, open-source reimplementation of the IMF’s Quantitative Climate Risk Assessment Fiscal Tool. A SovTech tool, built by Teal Insights and commissioned by NatureFinance. <strong>This is not an official IMF product</strong> and nothing in this pack is an IMF view.</p>
   <p>${escapeHtml(SOURCE_CREDIT)}</p>
 </footer>
 </main>

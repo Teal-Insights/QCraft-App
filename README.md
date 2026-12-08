@@ -4,7 +4,7 @@
 
 Q-CRAFT Explorer projects long-term fiscal outcomes (2009-2099) under different climate scenarios for 175 countries. It combines IMF World Economic Outlook data, UN population projections, and the IMF's FADCP climate damage estimates to show how warming affects sovereign debt sustainability.
 
-This is not an official IMF product. It is an independent project by [Teal Insights](https://tealinsights.com) and [NatureFinance](https://naturefinance.net) that aims for full parity with the original Excel-based tool. This is an initial version. We welcome feedback and contributions.
+This is not an official IMF product. The Explorer aims for full parity with the original Excel-based tool. This is an initial version. We welcome feedback and contributions.
 
 ![Q-CRAFT Explorer, the Baseline tab for Uganda](docs/screenshots/hero.png)
 
@@ -75,6 +75,6 @@ MIT
 
 ## Credits
 
-Built by [Teal Insights](https://tealinsights.com) and [NatureFinance](https://naturefinance.net). Based on the IMF Q-CRAFT methodology: the Q-CRAFT workbook is by the IMF Fiscal Affairs Department (Version 1.0_11-15-2024), documented in Tim, T. and Rahman, J. (2024), *Climate Change Fiscal Risks: User Guide for the Quantitative Climate Risk Assessment Fiscal Tool (Q-CRAFT), Version 1.0*, IMF Fiscal Affairs Department.
+A SovTech tool, built by Teal Insights and commissioned by NatureFinance. [Teal Insights](https://tealinsights.com) · [NatureFinance](https://naturefinance.net). Based on the IMF Q-CRAFT methodology: the Q-CRAFT workbook is by the IMF Fiscal Affairs Department (Version 1.0_11-15-2024), documented in Tim, T. and Rahman, J. (2024), *Climate Change Fiscal Risks: User Guide for the Quantitative Climate Risk Assessment Fiscal Tool (Q-CRAFT), Version 1.0*, IMF Fiscal Affairs Department.
 
 We welcome feedback: [lte@tealinsights.com](mailto:lte@tealinsights.com?subject=Q-CRAFT%20Explorer%20Feedback)

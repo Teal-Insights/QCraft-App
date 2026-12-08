@@ -398,7 +398,7 @@ export const ABOUT = {
   notImfHeading: 'This is not an IMF product',
   notImfBody:
     'Q-CRAFT Explorer is not an IMF product. It is an independent open-source ' +
-    'reimplementation by Teal Insights and NatureFinance. The IMF workbook and ' +
+    'reimplementation. A SovTech tool, built by Teal Insights and commissioned by NatureFinance. The IMF workbook and ' +
     'the IMF training materials remain the authoritative versions of the ' +
     'method. This tool is complementary to them, and Verified mode exists so ' +
     'you can hold it to that standard.',

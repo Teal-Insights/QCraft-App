@@ -513,7 +513,7 @@ export default function App() {
         )}
 
         <footer className="footer">
-          <span>Q-CRAFT Explorer by Teal Insights &amp; NatureFinance</span>
+          <span>A SovTech tool, built by Teal Insights and commissioned by NatureFinance.</span>
           <span> | MIT Licensed | </span>
           <a href={GUIDE_URLS.home} target="_blank" rel="noreferrer">
             Companion Guide

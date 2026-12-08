@@ -254,7 +254,7 @@ export function Sidebar({
       <div className="sidebar__head">
         <h1 className="sidebar__title">Q-CRAFT Explorer</h1>
         <p className="sidebar__subtitle">Based on the IMF’s Q-CRAFT methodology</p>
-        <p className="sidebar__attribution">by Teal Insights &amp; NatureFinance</p>
+        <p className="sidebar__attribution">A SovTech tool, built by Teal Insights and commissioned by NatureFinance.</p>
       </div>
 
       <Field
