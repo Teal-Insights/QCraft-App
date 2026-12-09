@@ -34,7 +34,7 @@ import {
 import { DEFAULT_CHARTS, type PacketCharts } from '../charts/register';
 import { MODES, type ModeId } from '../content/modes';
 import type { EngineParams, EngineResult, Provenance } from '../engine/types';
-import { APP_NAME, APP_VERSION } from './version';
+import { APP_CREDIT, APP_NAME, APP_VERSION } from './version';
 
 /**
  * Schema id for the run JSON. Bump the number if the shape changes
@@ -79,7 +79,7 @@ export interface RunAnnotations {
 
 export interface RunManifest {
   schema: typeof RUN_SCHEMA;
-  app: { name: string; version: string };
+  app: { name: string; version: string; credit?: string };
   /** ISO 8601, UTC. */
   generatedAt: string;
   country: { iso3c: string; name: string };
@@ -198,7 +198,7 @@ export function buildRunManifest({
 }: BuildManifestInput): RunManifest {
   return {
     schema: RUN_SCHEMA,
-    app: { name: APP_NAME, version: APP_VERSION },
+    app: { name: APP_NAME, version: APP_VERSION, credit: APP_CREDIT },
     generatedAt: now.toISOString(),
     country: { iso3c: result.iso3c, name: result.countryName },
     mode: result.provenance.mode,

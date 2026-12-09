@@ -1,3 +1,4 @@
+import { APP_CREDIT } from '../run/version';
 import { identityRows } from '../run/manifest';
 /**
  * CSV of results, with the run's provenance travelling inside the file.
@@ -51,6 +52,7 @@ export function manifestTrailer(manifest: RunManifest): string[] {
     '',
     row(['Run manifest']),
     row(['Application', `${manifest.app.name} ${manifest.app.version}`]),
+    row(['Explorer credit', APP_CREDIT]),
     row(['Generated', manifest.generatedAt]),
     row(['Country', `${manifest.country.name} (${manifest.country.iso3c})`]),
     row(['Data mode', modeLine(manifest)]),

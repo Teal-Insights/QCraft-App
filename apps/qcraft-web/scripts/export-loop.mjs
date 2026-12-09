@@ -72,6 +72,7 @@ const RUNS = [
   { mode: 'Verified', country: 'KEN', name: 'Kenya', register: 'Briefing' },
 ];
 
+const CREDIT = 'A SovTech tool, built by Teal Insights and commissioned by NatureFinance.';
 const VINTAGE = { Current: 'weo-2026-10', Verified: 'weo-2024-10' };
 
 const NOTES = {
@@ -219,6 +220,7 @@ page.on('console', (m) => {
 page.on('pageerror', (e) => consoleErrors.push(`pageerror: ${e.message}`));
 
 await page.goto(URL_BASE, { waitUntil: 'networkidle' });
+await page.getByRole('button', { name: 'Continue selected run' }).click();
 
 /** Wait for a country's inputs to arrive and the charts to be drawn from them. */
 async function settle() {
@@ -324,6 +326,7 @@ for (const run of RUNS) {
     const name = find(suffix);
     if (!name) continue;
     const body = text(name);
+    check(`${tag}: ${suffix} credits commissioning and authorship`, flat(body).includes(CREDIT));
     check(`${tag}: ${suffix} names the ${run.mode} vintage`, body.includes(vintage));
     check(`${tag}: ${suffix} carries the run label`, body.includes(RUN_LABEL));
     check(
@@ -347,6 +350,10 @@ for (const run of RUNS) {
     );
   }
 
+  const license = 'Q-CRAFT-Explorer-LICENSE.txt';
+  check(`${tag}: packet includes the complete Explorer software license`,
+    names.includes(license) && read(license).equals(readFileSync(join(APP_ROOT, '../../LICENSE'))));
+
   const runJson = JSON.parse(text(find('-run.json')));
   check(`${tag}: run file records the mode the user picked`, runJson.mode === run.mode.toLowerCase(), runJson.mode);
   check(`${tag}: run file records the country`, runJson.country.iso3c === run.country);
@@ -364,6 +371,7 @@ for (const run of RUNS) {
 
   // ── the workbook is a workbook ────────────────────────────────────────────
   const wb = readWorkbook(join(dir, find('.xlsx')));
+  check(`${tag}: workbook README credits commissioning and authorship`, flat(wb.readme_text).includes(CREDIT));
   check(
     `${tag}: workbook opens and has the six sheets`,
     JSON.stringify(wb.sheets) ===
@@ -476,7 +484,7 @@ for (const run of RUNS) {
 
   // ── reset, re-import, and confirm the run came back whole ─────────────────
   await page.getByRole('tab', { name: 'Baseline' }).click();
-  await page.getByRole('button', { name: 'Reset to engine defaults' }).click();
+  await page.getByRole('button', { name: 'Reset to Explorer defaults' }).click();
   await settle();
   check(
     `${tag}: reset returned the parameters to defaults`,

@@ -341,6 +341,7 @@ export function parseRun(
     app: {
       name: typeof app.name === 'string' ? app.name : 'Q-CRAFT Explorer',
       version: typeof app.version === 'string' ? app.version : 'unknown',
+      ...(typeof app.credit === 'string' ? { credit: app.credit } : {}),
     },
     generatedAt: typeof raw.generatedAt === 'string' ? raw.generatedAt : '',
     country: {

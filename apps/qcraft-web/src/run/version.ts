@@ -10,5 +10,7 @@
 
 export const APP_NAME = 'Q-CRAFT Explorer';
 
+export const APP_CREDIT = 'A SovTech tool, built by Teal Insights and commissioned by NatureFinance.';
+
 /** Keep in step with `version` in apps/qcraft-web/package.json. */
 export const APP_VERSION = '0.4.1';

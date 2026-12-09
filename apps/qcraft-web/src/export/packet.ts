@@ -1,3 +1,5 @@
+import licenseText from '../../../../LICENSE?raw';
+import { APP_CREDIT } from '../run/version';
 import { identityLine } from '../run/manifest';
 /**
  * The export packet: one archive, or any piece of it on its own.
@@ -232,7 +234,7 @@ export function packetFooter(manifest: RunManifest): string {
   return (
     `${manifest.country.name} · ${modeLine(manifest)} · data vintage ` +
     `${identityLine(manifest)} · ${manifest.app.name} ${manifest.app.version} · ` +
-    'Not an official IMF product'
+    `Not an official IMF product · ${APP_CREDIT}`
   );
 }
 
@@ -268,6 +270,7 @@ export async function buildPacketZip(
     });
   }
 
+  entries.push({ name: 'Q-CRAFT-Explorer-LICENSE.txt', bytes: encoder.encode(licenseText) });
   return buildZip(entries, new Date(manifest.generatedAt));
 }
 

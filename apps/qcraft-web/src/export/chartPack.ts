@@ -55,6 +55,7 @@ import {
   modeStatement,
   type RunManifest,
 } from '../run/manifest';
+import { APP_CREDIT } from '../run/version';
 import { SOURCE_CREDIT } from '../content/modes';
 import { fonts, theme } from '../theme';
 import { renderSpecSvg } from '../charts/svg';
@@ -290,7 +291,7 @@ export function renderChartPackHtml({ manifest, result, figures }: ChartPackInpu
   const runLabel = `${manifest.country.name} · ${dateHuman}`;
   const sourceLine =
     `${manifest.country.name} · ${modeLine(manifest)} · data vintage ` +
-    `${identityLine(manifest)} · ${manifest.app.name} ${manifest.app.version}`;
+    `${identityLine(manifest)} · ${manifest.app.name} ${manifest.app.version} · ${APP_CREDIT}`;
 
   const title = manifest.annotations.label
     ? manifest.annotations.label

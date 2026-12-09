@@ -94,3 +94,6 @@ agent-run*.log
 verification-logs/sweep/py-*/
 verification-logs/sweep/ts-*/
 verification-logs/sweep-prefix/
+
+# The app build copies the canonical repository license into its standalone bundle.
+/apps/qcraft-web/public/LICENSE

@@ -25,6 +25,7 @@ import { dirname, join, resolve } from 'node:path';
 const here = dirname(fileURLToPath(import.meta.url));
 const appRoot = resolve(here, '..');
 const repoRoot = resolve(appRoot, '../..');
+copyFileSync(join(repoRoot, 'LICENSE'), join(appRoot, 'public', 'LICENSE'));
 
 /** Must agree with MODES in src/content/modes.ts. */
 // Preserve every previously published payload URL as well as the active modes.
