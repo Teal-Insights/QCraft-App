@@ -8,7 +8,9 @@ This is not an official IMF product. The Explorer aims for full parity with the 
 
 ![Q-CRAFT Explorer — Baseline tab for Uganda](docs/screenshots/hero.png)
 
-**[Live App](https://tealinsights.shinyapps.io/q-craft_explorer1/)** | **[Companion Guide](https://teal-insights.github.io/QCraft-App/)** | **[Companion Guide (PDF)](https://teal-insights.github.io/QCraft-App/Q-CRAFT-Explorer-Companion-Guide.pdf)**
+**[Q-CRAFT Explorer v2](https://teal-insights.github.io/QCraft-App/explorer/)** | **[Operating guide](https://teal-insights.github.io/QCraft-App/guide/)** | **[Technical documentation](https://teal-insights.github.io/QCraft-App/docs/)**
+
+Earlier editions: [Shiny Explorer](https://tealinsights.shinyapps.io/q-craft_explorer1/) · [March 2026 companion](https://teal-insights.github.io/QCraft-App/) · [March companion PDF](https://teal-insights.github.io/QCraft-App/Q-CRAFT-Explorer-Companion-Guide.pdf).
 
 ## Key features
 
@@ -58,7 +60,7 @@ Full verification results are in `verification-logs/`.
 
 ## License
 
-MIT
+[MIT License](LICENSE). The original joint notice for Teal Insights and NatureFinance covers pre-existing contributions. NatureFinance holds copyright in work developed or modified under the Q-CRAFT v2 commission. Teal Insights is the author of that work.
 
 ## Credits
 
