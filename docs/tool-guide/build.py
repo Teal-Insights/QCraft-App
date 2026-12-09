@@ -550,7 +550,10 @@ for file, title, lede, body in pages:
  class="sub">Companion · October 2026 revision</span></header><div\
  class="layout"><nav aria-label="Companion chapters">{active}<a\
  href="{APP}">Open Explorer ↗</a></nav><main\
- id="main"><h1>{escape(title)}</h1><p class="lede">{lede}</p>{body}<footer>A SovTech tool, built by Teal Insights and commissioned by NatureFinance. Independent implementation of the IMF’s Q-CRAFT. <a\
+ id="main"><h1>{escape(title)}</h1><p class="lede">{lede}</p>{body}<footer>\
+A SovTech tool, built by Teal Insights\
+ and commissioned by NatureFinance.\
+ Independent implementation of the IMF’s Q-CRAFT. <a\
  href="{IMF}">Official IMF materials</a> · <a href="index.html">Companion\
  contents</a></footer></main></div></body></html>'''
     (OUT / file).write_text(content)
