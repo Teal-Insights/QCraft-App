@@ -4,11 +4,13 @@
 
 Q-CRAFT Explorer projects long-term fiscal outcomes (2009-2099) under different climate scenarios for 175 countries. It combines IMF World Economic Outlook data, UN population projections, and NGFS climate damage functions to show how warming affects sovereign debt sustainability.
 
-This is not an official IMF product. It is an independent project by [Teal Insights](https://tealinsights.com) and [NatureFinance](https://naturefinance.net) that aims for full parity with the original Excel-based tool. This is an initial version. We welcome feedback and contributions.
+This is not an official IMF product. The Explorer aims for full parity with the original Excel-based tool. This is an initial version. We welcome feedback and contributions.
 
 ![Q-CRAFT Explorer — Baseline tab for Uganda](docs/screenshots/hero.png)
 
-**[Live App](https://tealinsights.shinyapps.io/q-craft_explorer1/)** | **[Companion Guide](https://teal-insights.github.io/QCraft-App/)** | **[Companion Guide (PDF)](https://teal-insights.github.io/QCraft-App/Q-CRAFT-Explorer-Companion-Guide.pdf)**
+**[Q-CRAFT Explorer v2](https://teal-insights.github.io/QCraft-App/explorer/)** | **[Operating guide](https://teal-insights.github.io/QCraft-App/guide/)** | **[Technical documentation](https://teal-insights.github.io/QCraft-App/docs/)**
+
+Earlier editions: [Shiny Explorer](https://tealinsights.shinyapps.io/q-craft_explorer1/) · [March 2026 companion](https://teal-insights.github.io/QCraft-App/) · [March companion PDF](https://teal-insights.github.io/QCraft-App/Q-CRAFT-Explorer-Companion-Guide.pdf).
 
 ## Key features
 
@@ -58,10 +60,10 @@ Full verification results are in `verification-logs/`.
 
 ## License
 
-MIT
+[MIT License](LICENSE). The original joint notice for Teal Insights and NatureFinance covers pre-existing contributions. NatureFinance holds copyright in work developed or modified under the Q-CRAFT v2 commission. Teal Insights is the author of that work.
 
 ## Credits
 
-Built by [Teal Insights](https://tealinsights.com) and [NatureFinance](https://naturefinance.net). Based on the IMF Q-CRAFT methodology (Batini et al., 2024).
+A SovTech tool, built by Teal Insights and commissioned by NatureFinance. [Teal Insights](https://tealinsights.com) · [NatureFinance](https://naturefinance.net). Based on the IMF Q-CRAFT methodology (Batini et al., 2024).
 
 We welcome feedback: [lte@tealinsights.com](mailto:lte@tealinsights.com?subject=Q-CRAFT%20Explorer%20Feedback)
