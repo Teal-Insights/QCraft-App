@@ -3,7 +3,7 @@ run-name: "Tool release: ${{ inputs.operation || 'verify' }} | ${{ inputs.dispat
 
 # The repository's existing single Pages publisher. PRs build and verify only.
 # A later explicit approval must expressly cover these fixed forward bytes and
-# conditional exact 952-file current-site restoration, which may share one approval.
+# conditional exact 1,127-file October site restoration, which may share one approval.
 # Receipt hashes identify the parent's reviewed records; supplying a hash is
 # not itself user consent.
 # The guide/static tree is supplied as reviewed bytes, never rerendered in CI.
@@ -49,23 +49,23 @@ concurrency:
 
 env:
   # Fixed proposal identities. No arbitrary app ref, archive or digest input.
-  PROPOSAL_BASE_MAIN: c591c1a5e3400d1f51191d495441a21dc19aa33d
-  APP_REF: 2785bab1f358d370fbd84b5486fef0cf53694794
+  PROPOSAL_BASE_MAIN: 9dd9afab31e53ddd7228229768440c81649b8df2
+  APP_REF: 2abd8cd98addd31a787c81c638809ab6da2d40ba
   # The retained a6313ad7 engine package tree, including its locked build inputs.
   TRY_ENGINE_TREE: bbe936941c521ed1f868fedf1053e619df5b8e1c
-  RELEASE_TAG: qcraft-tool-2026-10-16
+  RELEASE_TAG: qcraft-tool-2026-12-09
   INPUTS_ARCHIVE: qcraft-tool-inputs-2026-10-16.tar.gz
   INPUTS_SHA256: eeafae728ab4bdebf2b9bc89a2e9cafe4245d579ab27640ed47beec785a65e4e
-  STATIC_ARCHIVE: qcraft-tool-static-2026-10-16.tar.gz
-  STATIC_SHA256: b2eb17eb23d3dac93af3be5b60676a7f252ec115cd18bd3c7f1ef98028b6c6e7
+  STATIC_ARCHIVE: qcraft-tool-static-2026-12-09.tar.gz
+  STATIC_SHA256: 5ea4c166ee354e4124371429b1e8cabb0fee8ef491309f619b13af6d5122c31c
   STATIC_ROOT: static
-  # Exact reviewed October forward site, including retained April teaching inputs.
-  SITE_SHA256: b7015342446f8b0e304f593f8d8676f9c830eeacf089fc0f9196cf478cd14656
-  SITE_FILES: '1127'
-  RESTORE_ARCHIVE: restore-current-952.tar.gz
-  RESTORE_SHA256: 37d04ddef10e908302920a69af048c0fd785cd0f22818367f0c520da1ac09172
-  RESTORE_SITE_SHA256: da4f3b30673c990d1873d8914da689919376227a31e7f7707736cc031767af56
-  RESTORE_SITE_FILES: '952'
+  # Exact reviewed credit-update site, including retained April teaching inputs.
+  SITE_SHA256: 98b3dfa72a5660a1015272e1a1c8fbfb1686ea6065334c579e0348db42b4801b
+  SITE_FILES: '1130'
+  RESTORE_ARCHIVE: restore-current-1127.tar.gz
+  RESTORE_SHA256: 37836bbeaebbdc1761014b4b6569609bf132bc01eedcb173b8ccf2f6c19775f4
+  RESTORE_SITE_SHA256: b7015342446f8b0e304f593f8d8676f9c830eeacf089fc0f9196cf478cd14656
+  RESTORE_SITE_FILES: '1127'
   # Match the reviewed portable dist, exercised at /QCraft-App/explorer/.
   # Relative base also retains the same bytes for the managed local fallback.
   VITE_BASE_PATH: ./
